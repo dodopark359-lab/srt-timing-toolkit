@@ -1,0 +1,10 @@
+scenario,anchor,spoken_onset_ms,cue_start_ms,error_ms,provenance
+offset,brush,2000,2300,300,synthetic source example
+offset,rinse,8000,8300,300,synthetic source example
+offset,dry,14000,14300,300,synthetic source example
+drift,brush,2000,2040,40,synthetic source example
+drift,rinse,8000,8160,160,synthetic source example
+drift,dry,14000,14280,280,synthetic source example
+edit_jump,brush,2000,2000,0,synthetic source example
+edit_jump,rinse,8000,8500,500,synthetic source example
+edit_jump,dry,14000,14500,500,synthetic source example
